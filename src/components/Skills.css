@@ -1,0 +1,54 @@
+#skills { background: var(--c5); }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.2rem;
+}
+
+.skill-cat {
+  background: var(--white);
+  border: 1px solid var(--c3);
+  border-radius: 12px;
+  padding: 1.4rem;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.skill-cat:hover {
+  border-color: var(--c1);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(191,211,203,0.4);
+}
+
+.skill-cat-title {
+  font-size: 0.7rem;
+  font-family: 'Fira Code', monospace;
+  color: var(--mid);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.skill-tag {
+  background: var(--c4);
+  border: 1px solid var(--c3);
+  color: var(--dark);
+  font-size: 0.8rem;
+  padding: 4px 11px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .skills-grid { grid-template-columns: 1fr; }
+}

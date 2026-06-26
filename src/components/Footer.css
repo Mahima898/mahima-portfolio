@@ -1,0 +1,128 @@
+.footer {
+  background: var(--dark);
+  width: 100%;
+}
+
+.footer-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 3.5rem 6%;
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1.2fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.footer-logo {
+  font-family: 'Fira Code', monospace;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--c5);
+}
+.footer-logo span {
+  color: var(--c1);
+}
+
+.footer-desc {
+  font-size: 0.83rem;
+  color: var(--c2);
+  line-height: 1.75;
+}
+
+.footer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--dark);
+  background: var(--c2);
+  padding: 5px 14px;
+  border-radius: 999px;
+  width: fit-content;
+}
+
+.badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #22c55e;
+  animation: blink 2s infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.footer-col-title {
+  font-size: 0.72rem;
+  font-family: 'Fira Code', monospace;
+  color: var(--c1);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.footer-link {
+  font-size: 0.85rem;
+  color: var(--c3);
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  transition: color 0.2s;
+  width: fit-content;
+}
+.footer-link:hover {
+  color: var(--c5);
+}
+
+/* ── Bottom Bar ── */
+.footer-bottom {
+  border-top: 1px solid var(--dark2);
+  padding: 1.2rem 6%;
+  text-align: center;
+}
+.footer-bottom p {
+  color: #8aab9e;
+  font-size: 0.8rem;
+  font-family: 'Fira Code', monospace;
+}
+
+
+@media (max-width: 768px) {
+  .footer-inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    padding: 2.5rem 6%;
+  }
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}

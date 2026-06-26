@@ -1,0 +1,123 @@
+#hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 6% 60px;
+  background: var(--c5);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-shape1 {
+  position: absolute;
+  right: -80px; top: 50%;
+  transform: translateY(-50%);
+  width: 520px; height: 520px;
+  border-radius: 50%;
+  background: var(--c4);
+  z-index: 0;
+}
+.hero-shape2 {
+  position: absolute;
+  right: 60px; top: 50%;
+  transform: translateY(-50%);
+  width: 360px; height: 360px;
+  border-radius: 50%;
+  background: var(--c3);
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 620px;
+}
+
+.hero-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--dark2);
+  background: var(--c3);
+  border: 1px solid var(--c2);
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 1.6rem;
+  font-family: 'Fira Code', monospace;
+}
+
+.chip-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--dark2);
+  animation: blink 2s infinite;
+}
+@keyframes blink {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.hero-name {
+  font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--dark);
+  margin-bottom: 0.5rem;
+}
+
+.hero-role {
+  font-family: 'Fira Code', monospace;
+  font-size: clamp(0.95rem, 2vw, 1.15rem);
+  color: var(--mid);
+  margin-bottom: 1.4rem;
+  min-height: 1.6em;
+}
+
+.cursor {
+  animation: blink 0.8s infinite;
+  margin-left: 1px;
+}
+
+.hero-desc {
+  font-size: 1rem;
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  max-width: 520px;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.hero-links {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.hero-link {
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.2s;
+}
+.hero-link:hover { color: var(--dark); }
+
+@media (max-width: 768px) {
+  .hero-shape1, .hero-shape2 { display: none; }
+  .hero-name { font-size: 2.4rem; }
+  .hero-btns { flex-direction: column; }
+  .btn-dark, .btn-ghost { text-align: center; }
+  .hero-links { flex-direction: column; gap: 0.8rem; }
+}
